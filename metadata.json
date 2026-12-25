@@ -1,0 +1,6 @@
+{
+  "name": "FestFlow",
+  "description": "Campus fest event manager with live seat capacity, clash detection, team registrations, check-in desk, AI event writer, and FestBot assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
